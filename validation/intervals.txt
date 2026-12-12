@@ -1,0 +1,21 @@
+Small checks, 0 to 5 trials per stratum
+  15,876 pairs of tables, 8,281 margin pairs
+  3,381 margin pairs with at least one zero denominator
+  361,375 interval checks, including 77,910 infeasible intervals
+  Zero discrepancies
+Published margins
+  Correct advice (4237, 2853, 2986), wrong advice (1115, 569, 490)
+  614,732 compatible tables, 1,742 pooled counts
+  Observed contrast -4.367895 percentage points
+  First positive at 332, exact ties (T, repair, loss) [(3694, 1384, 569)]
+  5,353 exact counts and 5,353 upper caps checked
+  14,329,981 inclusive intervals checked
+  Zero discrepancies
+Intervals and contrast extrema in percentage points
+  [0, 5352]  614,732 tables  [-90.390173, 86.115993]
+  [230, 230]  10 tables  [-5.855903, -3.623891]
+  [330, 330]  60 tables  [-14.643249, -0.011175]
+  [332, 332]  61 tables  [-14.818996, 0.061080]
+  [0, 331]  1,830 tables  [-14.643249, -0.011175]
+  [188, 240]  120 tables  [-6.734637, -3.262620]
+  [134, 401]  4,560 tables  [-20.794391, 2.517727]

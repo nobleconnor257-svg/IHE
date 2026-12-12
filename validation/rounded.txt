@@ -1,0 +1,3 @@
+Dermatology [67, 70, 51, 44, 4] 213933 feasible margin combinations, 45410276 compatible tables, bounds in pp -14.839210490383984 -0.06802108653682641
+Art [62, 73, 51, 34, 13] 304704 feasible margin combinations, 203739037 compatible tables, bounds in pp -16.572596447918308 0.24620069626647093
+Whole-percentage endpoint checks passed.
